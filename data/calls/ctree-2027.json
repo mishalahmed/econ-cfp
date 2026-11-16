@@ -29,17 +29,22 @@
   "registration_deadline": null,
   "membership_required": "No (membership in any organization not required)",
   "notification_date": null,
-  "keynotes": "Arik Levinson (Georgetown University); Jessica Goldberg (University of Maryland); a representative of the Federal Reserve Board of Governors",
+  "keynotes": "Arik Levinson (Georgetown University); Lisa D. Cook (Board of Governors of the Federal Reserve System); Jessica Goldberg (University of Maryland)",
   "journal": null,
   "submit_url": "https://www.aeaweb.org/committees/AEACEE/Conference/2027/submissions",
   "cfp_url": "https://www.aeaweb.org/about-aea/committees/economic-education/ctree/2027",
   "contact": "p.chaudhury@ucl.ac.uk (Parama Chaudhury, program chair)",
   "source_url": "https://www.aeaweb.org/committees/AEACEE/Conference/2027/submissions",
   "first_seen": "2026-10-10",
-  "last_verified": "2026-11-09",
-  "updated_at": "2026-10-10",
-  "change_kind": "seed",
-  "history": [],
+  "last_verified": "2026-11-16",
+  "updated_at": "2026-11-16",
+  "change_kind": "changed",
+  "history": [
+    {
+      "date": "2026-11-16",
+      "change": "Keynotes updated: Federal Reserve Board representative named as Lisa D. Cook"
+    }
+  ],
   "expected_deadline": null,
   "expected_note": null,
   "last_edition": null

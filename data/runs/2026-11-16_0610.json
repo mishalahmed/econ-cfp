@@ -1,0 +1,27 @@
+{
+  "started": "2026-11-16T06:04:00Z",
+  "finished": "2026-11-16T06:20:00Z",
+  "status": "partial",
+  "trigger": "scheduled",
+  "scope": "weekly",
+  "sources_checked": 32,
+  "new": [],
+  "changed": [
+    {"id": "weai-annual-2027", "name": "WEAI 2027", "change": "Volunteer paper deadline corrected to 2026-12-15 (2026-12-31 is the journal fee-waiver date); keynote Caroline Hoxby added"},
+    {"id": "cea-2027", "name": "CEA 2027", "change": "Deadline 2027-02-13 → 2027-02-12; dates note updated"},
+    {"id": "ctree-2027", "name": "AEA CTREE 2027", "change": "Keynote named: Lisa D. Cook"},
+    {"id": "es-nasm-2027", "name": "ES NASM 2027", "change": "Still expected; stated submission window 2026-12-01 to 2027-02-01 and keynotes recorded"}
+  ],
+  "expected_added": ["macci-annual-2028"],
+  "series_added": [],
+  "archived": [],
+  "unreachable": [
+    {"series_id": "earie", "url": "https://earie.org/earie-conference-intro/", "error": "HTTP 403"},
+    {"series_id": "cepr-applied-io", "url": "https://cepr.org/events/event-series/cepr-annual-applied-industrial-organisation-conference/27th-cepr-jie-conference", "error": "HTTP 403"},
+    {"series_id": "tse-digital", "url": "https://www.tse-fr.eu/conferences/2027-19th-digital-economics-conference", "error": "HTTP 403"},
+    {"series_id": "cepr-human-capital", "url": "https://www.tse-fr.eu/conferences/2026-1st-human-capital-conference", "error": "HTTP 403"},
+    {"series_id": "mea", "url": "https://mea.sites.grinnell.edu/forms-and-guidelines/", "error": "HTTP 503"},
+    {"series_id": "res", "url": "https://res.org.uk/event-listing/res2027/", "error": "empty page content"}
+  ],
+  "notes": "Not re-verified: earie-2027, cepr-applied-io-2027 (deadline 2026-11-22 still needs a manual look), tse-digital-2027, cepr-human-capital-2027, mea-2027 (2026-10-25 deadline passed, closure unconfirmed), res-2027. macci-annual-2027 deadline 2026-11-15 passed; page does not say closed. eea-esem-2027 remains expected (ES page lists submissions 2026-12-15 to 2027-02-23). AASLE Beijing 2026 and Ho Chi Minh City 2027, and APIOC 2026 Xiamen, have no call files because validate.py rejects China/Vietnam, conflicting with AGENT.md section 1; maintainer should relax the validator or confirm the rule."
+}

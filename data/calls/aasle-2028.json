@@ -5,7 +5,9 @@
   "name": "AASLE 2028 Conference",
   "edition": null,
   "organizer": "Asian and Australasian Society of Labour Economics (AASLE)",
-  "fields": ["Labor & Education"],
+  "fields": [
+    "Labor & Education"
+  ],
   "region": "Rotating",
   "city": null,
   "country": null,
@@ -34,7 +36,7 @@
   "contact": null,
   "source_url": "https://www.aasle.org/conferences",
   "first_seen": "2026-10-10",
-  "last_verified": "2026-11-02",
+  "last_verified": "2026-11-16",
   "updated_at": "2026-10-10",
   "change_kind": "seed",
   "history": [],

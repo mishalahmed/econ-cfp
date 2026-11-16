@@ -1,0 +1,59 @@
+{
+  "id": "macci-annual-2028",
+  "series_id": "macci-annual",
+  "status": "expected",
+  "name": "MaCCI Annual Conference 2028",
+  "edition": null,
+  "organizer": "Mannheim Centre for Competition and Innovation (MaCCI): ZEW Mannheim and University of Mannheim",
+  "fields": [
+    "IO"
+  ],
+  "region": "Europe",
+  "city": null,
+  "country": null,
+  "venue": null,
+  "conf_start": null,
+  "conf_end": null,
+  "conf_dates_note": "Usually March; 2028 dates and venue not announced",
+  "format": null,
+  "call_type": null,
+  "deadline": null,
+  "deadline_time": null,
+  "deadline_tz": null,
+  "deadline_note": null,
+  "full_paper_required": null,
+  "submission_requirements": null,
+  "submission_fee": null,
+  "registration_fee": null,
+  "registration_fee_usd": null,
+  "registration_deadline": null,
+  "membership_required": "No membership requirement stated in the last call",
+  "notification_date": null,
+  "keynotes": null,
+  "journal": null,
+  "submit_url": null,
+  "cfp_url": null,
+  "contact": null,
+  "source_url": "https://www.zew.de/MacciAnnual2027",
+  "first_seen": "2026-11-16",
+  "last_verified": "2026-11-16",
+  "updated_at": "2026-11-16",
+  "change_kind": "expected",
+  "history": [
+    {
+      "date": "2026-11-16",
+      "change": "Expected record added"
+    }
+  ],
+  "expected_deadline": "2027-11-15",
+  "expected_note": "Call usually posted September-October. Estimated from last edition's deadline (15 Nov 2026) shifted by one year; the 2028 call has not been published.",
+  "last_edition": {
+    "year": 2027,
+    "deadline": "2026-11-15",
+    "conf_start": "2027-03-11",
+    "conf_end": "2027-03-12",
+    "city": "Mannheim",
+    "country": "Germany",
+    "cfp_url": "https://ftp.zew.de/pub/zew-docs/veranstaltungen/MaCCI2027/CfPMaCCIAnnual2027.pdf"
+  }
+}

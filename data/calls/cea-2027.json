@@ -14,13 +14,13 @@
   "venue": "Lazaridis School of Business & Economics, Wilfrid Laurier University",
   "conf_start": "2027-05-27",
   "conf_end": "2027-05-29",
-  "conf_dates_note": "Thursday May 27 - Saturday May 29, 2027 (Embrace Day sessions May 27); online day May 21, 2027. City (Waterloo, Ontario) stated on economics.ca/annual-meeting; that page lists in-person meetings May 28-29, the CEA 2027 page May 27-29.",
+  "conf_dates_note": "Online day May 21, 2027; Embrace Day sessions May 27, 2027; in-person paper sessions May 28-29, 2027 (CEA 2027 page). City (Waterloo, Ontario) stated on economics.ca/annual-meeting.",
   "format": "Hybrid",
   "call_type": "Papers and sessions",
-  "deadline": "2027-02-13",
+  "deadline": "2027-02-12",
   "deadline_time": null,
   "deadline_tz": null,
-  "deadline_note": "Submission portal opens December 1, 2026. Deadline to submit paper or abstract: February 13, 2027. Session organizers contact the program office by January 31, 2027.",
+  "deadline_note": "Submission portal opens December 1, 2026. Deadline to submit paper or abstract: February 12, 2027. Session organizers contact the program office by January 31, 2027.",
   "full_paper_required": "No (abstract)",
   "submission_requirements": "Paper or abstract via the CEA online submission portal (opens Dec 1)",
   "submission_fee": null,
@@ -36,10 +36,15 @@
   "contact": "cea.confererence@gmail.com (program office, address as printed on the CEA 2027 page)",
   "source_url": "https://www.economics.ca/cea-2027",
   "first_seen": "2026-10-10",
-  "last_verified": "2026-11-09",
-  "updated_at": "2026-10-10",
-  "change_kind": "seed",
-  "history": [],
+  "last_verified": "2026-11-16",
+  "updated_at": "2026-11-16",
+  "change_kind": "changed",
+  "history": [
+    {
+      "date": "2026-11-16",
+      "change": "Submission deadline now stated as 2027-02-12 (was 02-13); dates note updated"
+    }
+  ],
   "expected_deadline": null,
   "expected_note": null,
   "last_edition": null
