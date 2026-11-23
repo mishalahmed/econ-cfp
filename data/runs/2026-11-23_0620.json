@@ -1,0 +1,24 @@
+{
+  "started": "2026-11-23T06:04:00Z",
+  "finished": "2026-11-23T06:06:00Z",
+  "status": "partial",
+  "trigger": "scheduled",
+  "scope": "weekly",
+  "sources_checked": 32,
+  "new": [],
+  "changed": [
+    {"id": "weai-annual-2027", "name": "WEAI 2027", "change": "Submit URL added (https://www.weai.org/submit-an-abstract); deadline unchanged 2026-12-15"}
+  ],
+  "expected_added": [],
+  "series_added": [],
+  "archived": [],
+  "unreachable": [
+    {"series_id": "earie", "url": "https://earie.org/earie-conference-intro/", "error": "HTTP 403"},
+    {"series_id": "cepr-applied-io", "url": "https://cepr.org/events/open-calls-papers", "error": "HTTP 403"},
+    {"series_id": "tse-digital", "url": "https://www.tse-fr.eu/conferences/2027-19th-digital-economics-conference", "error": "HTTP 502"},
+    {"series_id": "cepr-human-capital", "url": "https://www.tse-fr.eu/conferences/2026-1st-human-capital-conference", "error": "HTTP 502"},
+    {"series_id": "mea", "url": "https://mea.sites.grinnell.edu/forms-and-guidelines/", "error": "HTTP 503"},
+    {"series_id": "appam", "url": "https://www.appam.org/fall-conference/", "error": "HTTP 503"}
+  ],
+  "notes": "Not re-verified: earie-2027, cepr-applied-io-2027 (deadline 2026-11-22 now passed; closure unconfirmed), tse-digital-2027, cepr-human-capital-2027, mea-2027 (2026-10-25 deadline passed), appam. macci-annual-2027 deadline 2026-11-15 passed; page does not say closed. areuea-assa-2027 page is inconsistent about whether the paper portal is open (deadline 2026-04-01 on file; poster deadline 1 Nov). abfer page also lists a separate poster call (15 Nov 2026 to 15 Jan 2027), not recorded. sea-2026 ends 2026-11-21 and will be eligible for archiving after 60 days. AASLE Beijing 2026 / Ho Chi Minh City 2027 and APIOC 2026 Xiamen have no call files because validate.py rejects China/Vietnam, conflicting with AGENT.md section 1; maintainer should relax the validator or confirm the rule."
+}

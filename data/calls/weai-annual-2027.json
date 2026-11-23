@@ -11,7 +11,7 @@
   "region": "US",
   "city": "Honolulu, HI",
   "country": "USA",
-  "venue": "Hilton Hawaiian Village, 2005 Kalia Road, Honolulu",
+  "venue": "Hilton Hawaiian Village, 2005 Kālia Road, Honolulu",
   "conf_start": "2027-06-27",
   "conf_end": "2027-07-01",
   "conf_dates_note": "In-person program June 27 - July 1, 2027; virtual sessions June 23, 2027 via Zoom",
@@ -31,18 +31,22 @@
   "notification_date": null,
   "keynotes": "Caroline Hoxby (Stanford University), featured speaker and Presidential Address",
   "journal": "Members get a journal submission fee waiver for Economic Inquiry or Contemporary Economic Policy submissions made within six months after the conference",
-  "submit_url": null,
+  "submit_url": "https://www.weai.org/submit-an-abstract",
   "cfp_url": "https://www.weai.org/events/102nd-annual-conference",
   "contact": "submissions@weai.org; sessions@weai.org",
   "source_url": "https://www.weai.org/events/102nd-annual-conference",
   "first_seen": "2026-10-10",
-  "last_verified": "2026-11-16",
-  "updated_at": "2026-11-16",
+  "last_verified": "2026-11-23",
+  "updated_at": "2026-11-23",
   "change_kind": "changed",
   "history": [
     {
       "date": "2026-11-16",
       "change": "Volunteer paper deadline corrected to 2026-12-15 (conference page); keynote added"
+    },
+    {
+      "date": "2026-11-23",
+      "change": "Submission URL added (weai.org/submit-an-abstract); other fields re-verified"
     }
   ],
   "expected_deadline": null,
