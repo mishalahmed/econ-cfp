@@ -1,0 +1,28 @@
+{
+  "started": "2026-12-07T06:09:00Z",
+  "finished": "2026-12-07T06:40:00Z",
+  "status": "partial",
+  "trigger": "scheduled",
+  "scope": "weekly",
+  "sources_checked": 32,
+  "new": [{"id": "es-nasm-2027", "name": "2027 North American Summer Meeting of the Econometric Society", "deadline": "2027-02-01"}],
+  "changed": [],
+  "expected_added": ["ctree-2028"],
+  "series_added": [],
+  "archived": [],
+  "unreachable": [
+    {"series_id": "earie", "url": "https://earie.org/earie-conference-intro/", "error": "HTTP 403"},
+    {"series_id": "cepr-applied-io", "url": "https://cepr.org/events/open-calls-papers", "error": "HTTP 403"},
+    {"series_id": "tse-digital", "url": "https://www.tse-fr.eu/conferences/2027-19th-digital-economics-conference", "error": "HTTP 502"},
+    {"series_id": "mea", "url": "https://mea.sites.grinnell.edu/forms-and-guidelines/", "error": "HTTP 503"},
+    {"series_id": "aefp", "url": "https://aefpweb.org/callforproposals", "error": "fetch tool safety check rate-limited"},
+    {"series_id": "appam", "url": "https://www.appam.org/fall-conference/", "error": "fetch tool safety check rate-limited"},
+    {"series_id": "assa-aea", "url": "https://www.aeaweb.org/conference/submissions", "error": "fetch tool safety check rate-limited"},
+    {"series_id": "eea-esem", "url": "https://www.eeassoc.org/congress", "error": "fetch tool safety check rate-limited"},
+    {"series_id": "iwaee", "url": "https://iwaee.org/new/", "error": "bot-verification page"},
+    {"series_id": "res", "url": "https://res.org.uk/event-listing/res-2026-annual-conference/submissions/", "error": "empty response"},
+    {"series_id": "zew-ict", "url": "https://www.zew.de/ict-conference", "error": "fetch tool safety check rate-limited"},
+    {"series_id": "bsf-io", "url": "https://bse.eu/summer-forum/workshops/applied-industrial-organization", "error": "fetch tool safety check rate-limited"}
+  ],
+  "notes": "Not re-verified from official pages (last_verified unchanged): iwaee-2027, res-2027, mea-2027/2028, earie-2027, tse-digital-2027/2028, cepr-applied-io-2027; zew-ict-2027, bsf-io-2027, aefp, appam, assa-aea and eea-esem records checked only via search results or the Econometric Society events page. cea-2027: abstract portal opened 2026-12-01 (requirements/notes updated, deadline 2027-02-12 unchanged). es-nasm-2027: deadline time/zone and fees not stated. cepr-applied-io has no expected record for the next edition (CEPR page blocked). AASLE Beijing 2026 / Ho Chi Minh City 2027 still have no call files (validate.py rejects China/Vietnam)."
+}
