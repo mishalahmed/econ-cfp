@@ -1,0 +1,59 @@
+{
+  "id": "cepr-applied-io-2028",
+  "series_id": "cepr-applied-io",
+  "status": "expected",
+  "name": "28th CEPR-JIE Conference on Applied Industrial Organization",
+  "edition": "28th",
+  "organizer": "CEPR and the Journal of Industrial Economics (JIE)",
+  "fields": [
+    "IO"
+  ],
+  "region": "Europe",
+  "city": null,
+  "country": null,
+  "venue": null,
+  "conf_start": null,
+  "conf_end": null,
+  "conf_dates_note": "2028 dates and venue not announced",
+  "format": null,
+  "call_type": null,
+  "deadline": null,
+  "deadline_time": null,
+  "deadline_tz": null,
+  "deadline_note": null,
+  "full_paper_required": null,
+  "submission_requirements": null,
+  "submission_fee": null,
+  "registration_fee": null,
+  "registration_fee_usd": null,
+  "registration_deadline": null,
+  "membership_required": "No membership requirement stated in the last call",
+  "notification_date": null,
+  "keynotes": null,
+  "journal": null,
+  "submit_url": null,
+  "cfp_url": null,
+  "contact": null,
+  "source_url": "https://cepr.org/events/event-series/cepr-annual-applied-industrial-organisation-conference/27th-cepr-jie-conference",
+  "first_seen": "2026-12-14",
+  "last_verified": "2026-12-14",
+  "updated_at": "2026-12-14",
+  "change_kind": "expected",
+  "history": [
+    {
+      "date": "2026-12-14",
+      "change": "Expected record added"
+    }
+  ],
+  "expected_deadline": "2027-11-22",
+  "expected_note": "Call usually posted September-October. Estimated from last edition's deadline (22 Nov 2026) shifted by one year; the 2028 call has not been published.",
+  "last_edition": {
+    "year": 2027,
+    "deadline": "2026-11-22",
+    "conf_start": "2027-05-27",
+    "conf_end": "2027-05-28",
+    "city": "Tilburg",
+    "country": "Netherlands",
+    "cfp_url": "https://cepr.org/events/event-series/cepr-annual-applied-industrial-organisation-conference/27th-cepr-jie-conference"
+  }
+}

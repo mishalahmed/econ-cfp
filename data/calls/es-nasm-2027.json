@@ -29,16 +29,16 @@
   "registration_deadline": "2027-03-20",
   "membership_required": "At least one author of each paper must be an Econometric Society member",
   "notification_date": "2027-03-01",
-  "keynotes": "Jean-Marc Robin (Sciences Po), President's Address; Ricardo Reis (LSE), Walras-Bowley Lecture; Leeat Yariv (Princeton), Hotelling Lecture",
+  "keynotes": "Jean-Marc Robin (Sciences Po), President's Address; Cecile Gaubert (UC Berkeley), Cowles Lecture; Ricardo Reis (LSE), Walras-Bowley Lecture; Leeat Yariv (Princeton), Hotelling Lecture",
   "journal": null,
   "submit_url": "https://app.oxfordabstracts.com/stages/84337/submitter",
   "cfp_url": "https://www.econometricsociety.org/regional-activities/schedule/2027/06/10/2027-North-American-Summer-Meeting-Baltimore-MD",
   "contact": null,
   "source_url": "https://www.econometricsociety.org/regional-activities/schedule/2027/06/10/2027-North-American-Summer-Meeting-Baltimore-MD",
   "first_seen": "2026-10-10",
-  "last_verified": "2026-12-07",
-  "updated_at": "2026-12-07",
-  "change_kind": "new",
+  "last_verified": "2026-12-14",
+  "updated_at": "2026-12-14",
+  "change_kind": "changed",
   "history": [
     {
       "date": "2026-11-16",
@@ -47,6 +47,10 @@
     {
       "date": "2026-12-07",
       "change": "Call announced"
+    },
+    {
+      "date": "2026-12-14",
+      "change": "Keynotes: Cecile Gaubert (UC Berkeley), Cowles Lecture added"
     }
   ],
   "expected_deadline": null,

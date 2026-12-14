@@ -1,0 +1,28 @@
+{
+  "started": "2026-12-14T06:08:00Z",
+  "finished": "2026-12-14T06:25:00Z",
+  "status": "partial",
+  "trigger": "scheduled",
+  "scope": "weekly",
+  "sources_checked": 32,
+  "new": [
+    {"id": "uea-europe-2027", "name": "UEA 16th European Meeting 2027 (Paris)", "deadline": "2027-01-22"}
+  ],
+  "changed": [
+    {"id": "iwaee-2027", "name": "IWAEE 2027", "change": "Call for papers now open (deadline 2027-02-28 unchanged)"},
+    {"id": "es-nasm-2027", "name": "ES North American Summer Meeting 2027", "change": "Keynote added: Cecile Gaubert (Cowles Lecture)"},
+    {"id": "cea-2027", "name": "CEA 2027", "change": "Presenter registration deadline 2027-04-03 -> 2027-04-02"}
+  ],
+  "expected_added": ["cepr-applied-io-2028"],
+  "series_added": [],
+  "archived": [],
+  "unreachable": [
+    {"series_id": "earie", "url": "https://earie.org/earie-conference-intro/", "error": "HTTP 403 (bot check)"},
+    {"series_id": "cepr-applied-io", "url": "https://cepr.org/events/open-calls-papers", "error": "HTTP 403 (bot check)"},
+    {"series_id": "tse-digital", "url": "https://www.tse-fr.eu/conferences/2027-19th-digital-economics-conference", "error": "HTTP 502"},
+    {"series_id": "cepr-human-capital", "url": "https://www.tse-fr.eu/conferences/2026-1st-human-capital-conference", "error": "HTTP 502"},
+    {"series_id": "mea", "url": "https://mea.sites.grinnell.edu/forms-and-guidelines/", "error": "HTTP 503"},
+    {"series_id": "res", "url": "https://res.org.uk/event-listing/res-conference-overview/", "error": "empty content"}
+  ],
+  "notes": "Records not re-verified (unreachable): earie-2027, cepr-applied-io-2027, tse-digital-2027/2028, cepr-human-capital-2027, mea-2027/2028, res-2027. RES: a site search suggests the Speed/Poster deadline is 5 Apr 2027 on the submissions page versus 12 Apr 2027 in our record; could not confirm, please check. EEA-ESEM Important Dates page lists submission window 15 Dec 2026 to 23 Feb 2027 (still expected until the call is published). IIOC says its call will be out in December 2026. uea-north-america-2027 now has a stated venue (ITAM, Mexico City, 24-25 Sep 2027); validate.py flags country Mexico as outside dashboard regions (AGENT.md allows Rotating with country named), left as is. areuea-assa-2027 page is internally inconsistent about the paper deadline; record unchanged."
+}

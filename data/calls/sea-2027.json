@@ -3,18 +3,18 @@
   "series_id": "sea",
   "status": "expected",
   "name": "SEA 2027 Annual Meeting",
-  "edition": null,
+  "edition": "97th Annual Meeting",
   "organizer": "Southern Economic Association (SEA)",
   "fields": [
     "General"
   ],
   "region": "US",
-  "city": null,
+  "city": "Nashville, TN",
   "country": "USA",
   "venue": null,
-  "conf_start": null,
-  "conf_end": null,
-  "conf_dates_note": "Location and dates not yet announced; the meeting is usually held in late November (Saturday-Monday before Thanksgiving).",
+  "conf_start": "2027-11-19",
+  "conf_end": "2027-11-22",
+  "conf_dates_note": "97th Annual Meeting, November 19-22, 2027, Nashville, TN (SEA Upcoming Meetings page). Call for papers not yet posted.",
   "format": null,
   "call_type": "Papers and sessions",
   "deadline": null,
@@ -34,12 +34,17 @@
   "submit_url": null,
   "cfp_url": null,
   "contact": null,
-  "source_url": "https://southerneconomic.org/conference/",
+  "source_url": "https://southerneconomic.org/conference/upcoming-meetings/",
   "first_seen": "2026-10-10",
-  "last_verified": "2026-12-07",
-  "updated_at": "2026-10-10",
+  "last_verified": "2026-12-14",
+  "updated_at": "2026-12-14",
   "change_kind": "seed",
-  "history": [],
+  "history": [
+    {
+      "date": "2026-12-14",
+      "change": "Venue city and dates added to expected record (Upcoming Meetings page)"
+    }
+  ],
   "expected_deadline": "2027-04-01",
   "expected_note": "Call usually posted in December-January. Estimated from last edition's deadline (1 Apr 2026).",
   "last_edition": {

@@ -20,7 +20,7 @@
   "deadline": "2027-02-28",
   "deadline_time": null,
   "deadline_tz": null,
-  "deadline_note": "Site states \"Midnight, 28 February 2027\"; the news section says the call is \"opening soon\" (submission not yet open when checked); time zone not stated.",
+  "deadline_note": "Site states \"Midnight, 28 February 2027\"; time zone not stated. Site now states \"Call for papers 2027 now open\" (previously \"opening soon\").",
   "full_paper_required": "Preferred",
   "submission_requirements": "Full paper or extended abstract; all applied areas of education economics considered; preference given to full papers for contributed sessions",
   "submission_fee": null,
@@ -36,13 +36,17 @@
   "contact": "contact@iwaee.org; Giuseppe Migali gmigali@iwaee.org",
   "source_url": "https://iwaee.org/new/",
   "first_seen": "2026-10-10",
-  "last_verified": "2026-11-30",
-  "updated_at": "2026-11-30",
-  "change_kind": "new",
+  "last_verified": "2026-12-14",
+  "updated_at": "2026-12-14",
+  "change_kind": "changed",
   "history": [
     {
       "date": "2026-11-30",
       "change": "Call announced: IWAEE 2027, Catanzaro, 20-22 June 2027; deadline 2027-02-28"
+    },
+    {
+      "date": "2026-12-14",
+      "change": "Submission now open: site changed from \"opening soon\" to \"Call for papers 2027 now open\"; deadline unchanged (28 Feb 2027)"
     }
   ],
   "expected_deadline": null,
